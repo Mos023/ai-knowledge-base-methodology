@@ -89,9 +89,9 @@ MIT
 
 ## Copyright
 
-Copyright (c) 2026 Mos23.cheng
+Copyright (c) 2026 Mos023.cheng
 
-Author: Mos23.cheng
+Author: Mos023.cheng
 Email: vipqk233@qq.com
 
 ---
